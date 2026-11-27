@@ -1,0 +1,5 @@
+C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build-raylib/CMakeFiles/barkc.dir
+C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build-raylib/CMakeFiles/bark-raylib.dir
+C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build-raylib/CMakeFiles/test.dir
+C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build-raylib/CMakeFiles/edit_cache.dir
+C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build-raylib/CMakeFiles/rebuild_cache.dir

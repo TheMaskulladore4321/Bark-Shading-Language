@@ -1,0 +1,3 @@
+C:\Users\masku\mingw64\bin\cmake.exe -E rm -f CMakeFiles\barkc.dir/objects.a
+C:\Users\masku\mingw64\bin\llvm-ar.exe qc CMakeFiles\barkc.dir/objects.a @CMakeFiles\barkc.dir\objects1.rsp
+C:\Users\masku\mingw64\bin\clang++.exe -g -Wl,--whole-archive CMakeFiles\barkc.dir/objects.a -Wl,--no-whole-archive -o barkc.exe -Wl,--out-implib,libbarkc.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\barkc.dir\linkLibs.rsp

@@ -1,0 +1,11 @@
+# ninja log v6
+204	541	8175011567399485	CMakeFiles/bark-raylib.dir/raylib_runner.cpp.obj	47c060ca20956033
+28	892	8175011565544048	CMakeFiles/barkc.dir/token.cpp.obj	aa62947de7d878b1
+53	1207	8175011565794109	CMakeFiles/barkc.dir/lexer.cpp.obj	1f3513e6437eecf8
+129	1274	8175011566549390	CMakeFiles/barkc.dir/codegen.cpp.obj	5165f2a615e59dd6
+4	1767	8175011565290015	CMakeFiles/barkc.dir/main.cpp.obj	ab5c773852f10553
+96	2159	8175011566254214	CMakeFiles/barkc.dir/parser.cpp.obj	3f52a8da36f13ccf
+544	2470	8175011570706490	bark-raylib.exe	592681b0cc8cdf08
+2160	4468	8175011586856998	barkc.exe	4752c68f4e3671cd
+14	910	8175035965181442	CMakeFiles/bark-raylib.dir/raylib_runner.cpp.obj	47c060ca20956033
+912	3749	8175035974167956	bark-raylib.exe	592681b0cc8cdf08

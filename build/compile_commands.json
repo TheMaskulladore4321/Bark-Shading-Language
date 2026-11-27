@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build",
+  "command": "C:\\Users\\masku\\mingw64\\bin\\clang++.exe  @CMakeFiles/barkc.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\barkc.dir\\main.cpp.obj -c C:\\Users\\masku\\Downloads\\Bark-Shading-Language-polished\\Bark-Shading-Language-master\\main.cpp",
+  "file": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/main.cpp",
+  "output": "CMakeFiles/barkc.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build",
+  "command": "C:\\Users\\masku\\mingw64\\bin\\clang++.exe  @CMakeFiles/barkc.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\barkc.dir\\token.cpp.obj -c C:\\Users\\masku\\Downloads\\Bark-Shading-Language-polished\\Bark-Shading-Language-master\\token.cpp",
+  "file": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/token.cpp",
+  "output": "CMakeFiles/barkc.dir/token.cpp.obj"
+},
+{
+  "directory": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build",
+  "command": "C:\\Users\\masku\\mingw64\\bin\\clang++.exe  @CMakeFiles/barkc.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\barkc.dir\\lexer.cpp.obj -c C:\\Users\\masku\\Downloads\\Bark-Shading-Language-polished\\Bark-Shading-Language-master\\lexer.cpp",
+  "file": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/lexer.cpp",
+  "output": "CMakeFiles/barkc.dir/lexer.cpp.obj"
+},
+{
+  "directory": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build",
+  "command": "C:\\Users\\masku\\mingw64\\bin\\clang++.exe  @CMakeFiles/barkc.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\barkc.dir\\parser.cpp.obj -c C:\\Users\\masku\\Downloads\\Bark-Shading-Language-polished\\Bark-Shading-Language-master\\parser.cpp",
+  "file": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/parser.cpp",
+  "output": "CMakeFiles/barkc.dir/parser.cpp.obj"
+},
+{
+  "directory": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/build",
+  "command": "C:\\Users\\masku\\mingw64\\bin\\clang++.exe  @CMakeFiles/barkc.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\barkc.dir\\codegen.cpp.obj -c C:\\Users\\masku\\Downloads\\Bark-Shading-Language-polished\\Bark-Shading-Language-master\\codegen.cpp",
+  "file": "C:/Users/masku/Downloads/Bark-Shading-Language-polished/Bark-Shading-Language-master/codegen.cpp",
+  "output": "CMakeFiles/barkc.dir/codegen.cpp.obj"
+}
+]
