@@ -1,0 +1,14 @@
+uniform mat4 mvp;
+input vec3 vertexPosition;
+input vec2 vertexTexCoord;
+varying vec2 uv;
+output vec4 fragColor;
+
+vertex {
+    gl_Position = mvp * vec4(vertexPosition, 1.0);
+    uv = vertexTexCoord;
+}
+
+fragment {
+    fragColor = vec4(uv.x, uv.y, 0.35, 1.0);
+}

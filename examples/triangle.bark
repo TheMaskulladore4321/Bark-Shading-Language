@@ -1,0 +1,12 @@
+// Minimal Bark program: a solid cyan fragment shader.
+uniform mat4 mvp;
+input vec3 vertexPosition;
+output vec4 fragColor;
+
+vertex {
+    gl_Position = mvp * vec4(vertexPosition, 1.0);
+}
+
+fragment {
+    fragColor = vec4(0.12, 0.62, 0.92, 1.0);
+}

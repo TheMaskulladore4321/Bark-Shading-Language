@@ -1,0 +1,23 @@
+# Build output
+/build/
+/build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+Makefile
+
+# Generated shaders
+vertex.glsl
+fragment.glsl
+*.spv
+
+# IDE / OS
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
